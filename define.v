@@ -1,0 +1,1 @@
+`define HASH_BW   14-1
